@@ -105,7 +105,7 @@ function App() {
       <div className="workspace-switch"><div className="workspace-icon"><Building2 size={17}/></div><div><small>HACKATHON DEMO</small><b>Kaya AI Grand Challenge</b></div></div>
       <div className="nav-label">PROCUREMENT</div>
       <nav>{nav.map(item => <button key={item.id} className={`nav-item ${tab === item.id ? 'active' : ''}`} onClick={() => setTab(item.id)}><item.icon size={17}/><span>{item.label}</span>{item.count != null && <em>{item.count}</em>}</button>)}</nav>
-      <div className="sidebar-bottom"><div className="cat-corner"><img src="/procureiq-cat.png" alt="A cheerful cat sitting on a cushion"/></div></div>
+      <div className="sidebar-bottom"><div className="cat-corner"><img className="mascot-gif" src="/procureiq-mascot.gif" alt="Animated cat looking around with clouds"/></div></div>
     </aside>
 
     <main className="main-area">

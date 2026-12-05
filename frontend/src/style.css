@@ -81,8 +81,6 @@ body{background:#f5f3ed}
 .brand{height:118px;padding:0 1px 15px;margin-bottom:10px;overflow:hidden}
 .brand-logo{display:block;width:100%;height:112px;object-fit:cover;object-position:center 50%;border-radius:7px}
 @media(max-width:760px){.brand{height:44px;padding:0;margin:0 0 20px;justify-content:center}.brand-logo{width:44px;height:44px;object-fit:cover;border-radius:8px}}
-@keyframes cat-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
-.cat-corner{height:180px;display:grid;place-items:center;background:transparent;border:0;box-shadow:none;overflow:hidden}
-.cat-corner img{width:145%;height:145%;max-width:none;object-fit:contain;object-position:center;animation:cat-bob 3.8s ease-in-out infinite}
-@media(max-width:760px){.cat-corner{width:44px;height:44px}.cat-corner img{width:165%;height:165%}}
-@media(prefers-reduced-motion:reduce){.cat-corner img{animation:none}}
+.cat-corner{height:210px;position:relative;overflow:hidden;background:transparent;border:0;box-shadow:none;display:grid;place-items:center}
+.mascot-gif{display:block;width:100%;height:210px;object-fit:contain;object-position:center}
+@media(max-width:760px){.cat-corner{width:44px;height:70px}.mascot-gif{width:70px;height:70px;max-width:none}}

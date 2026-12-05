@@ -1,3 +1,7 @@
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 235528" src="https://github.com/user-attachments/assets/cce10426-fba7-439e-b217-ad65d6ee1c1a" />
+
+
 # ProcureIQ
 
 ProcureIQ is a construction procurement specialist for extracting vendor quotations, checking their evidence and arithmetic, comparing bids, and reviewing technical compliance and commercial risk. It is designed to expose specialist capabilities to an Amber-style orchestrator through MCP tools. [Kaya’s challenge description](https://kaya-ai-grand-challenge.devpost.com/) describes Amber as coordinating procurement work and handing jobs to specialist agents; its public page does not specify an integration endpoint or authentication contract, so this project provides the specialist interface rather than a live Kaya connection.

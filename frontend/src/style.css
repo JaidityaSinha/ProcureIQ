@@ -84,3 +84,16 @@ body{background:#f5f3ed}
 .cat-corner{height:210px;position:relative;overflow:hidden;background:transparent;border:0;box-shadow:none;display:grid;place-items:center}
 .mascot-gif{display:block;width:100%;height:210px;object-fit:contain;object-position:center}
 @media(max-width:760px){.cat-corner{width:44px;height:70px}.mascot-gif{width:70px;height:70px;max-width:none}}
+.analysis-view .finding-card{padding:16px;gap:13px}
+.analysis-view .finding-mark{width:36px;height:36px}
+.analysis-view .finding-top>b{font-size:13px;line-height:1.5;color:#263850}
+.analysis-view .finding-top .match-badge{font-size:10px;padding:5px 9px}
+.analysis-view .finding-body>small{font-size:11px;color:#53647d;margin-top:5px}
+.analysis-view .finding-body>p{font-size:12px;line-height:1.6;color:#34445b;margin-top:9px}
+.analysis-view .finding-body blockquote{font-size:11px;line-height:1.55;color:#485a73;padding:9px 11px;margin-top:9px}
+.analysis-view .finding-body details{font-size:11px;margin-top:8px}
+.analysis-view .finding-body summary{font-size:11px}
+.analysis-view .finding-body q{font-size:11px;line-height:1.6;color:#485a73}
+.analysis-view .notice-panel b{font-size:12px}
+.analysis-view .notice-panel p{font-size:11px;line-height:1.55}
+.analysis-view .finding-list{gap:12px}
